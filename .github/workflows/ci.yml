@@ -1,0 +1,9 @@
+name: CI
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: test-sshedge-org/test-allowlist-action-src-1796737202@bbed62fd671d780e1451848975d13da7c406d71e # v1

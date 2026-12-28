@@ -1,0 +1,8 @@
+name: Revalidate probe
+on: pull_request
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sshedge71/test-allowlist-action-src2-1796737202@3ae25aa95e63ef0193fdbe5a2ecb67bc845126ec
